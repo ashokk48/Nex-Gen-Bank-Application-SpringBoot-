@@ -77,6 +77,7 @@ public class PaymentController {
     }
 
     @PostMapping("/verify")
+    @PostMapping("/verify/Name")
     public ResponseEntity<String> verifyPayment(@Valid @RequestBody PaymentVerifyRequest request) {
         // Verify signature
         boolean isValid = razorpayService.verifySignature(
